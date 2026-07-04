@@ -20,7 +20,7 @@ a{
 
 /* banner start  */
 .banner{
-    height: 90vh;
+    height: 720px;
     background: url(../images/carimage.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -56,6 +56,7 @@ a{
     display: flex;
     justify-content: end;
     column-gap: 30px;
+    justify-content: space-evenly;
 }
 .menu ul li a{
     font-size: 30px;
